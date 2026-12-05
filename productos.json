@@ -1,5 +1,85 @@
 [
   {
+    "CODIGO": 4222,
+    "DESCRIPCION": "Silla Reposera Plegable con Resortes",
+    "PRECIO TARJETA": 35300,
+    "CATEGORIA": "Sillas",
+    "PRECIO EFECTIVO": 30000,
+    "STOCK": 1,
+    "ESTADO": "OK",
+    "COSTO": 25810
+  },
+  {
+    "CODIGO": 4221,
+    "DESCRIPCION": "Reloj Smartwatch T800 Ultra 1.99 INFINITE DISPLAY",
+    "PRECIO TARJETA": 24000,
+    "CATEGORIA": "Relojes",
+    "PRECIO EFECTIVO": 20400,
+    "STOCK": 1,
+    "ESTADO": "OK",
+    "COSTO": 11500
+  },
+  {
+    "CODIGO": 4220,
+    "DESCRIPCION": "Cable con soporte tipo C Sanci 240W SC-X2250C",
+    "PRECIO TARJETA": 9410,
+    "CATEGORIA": "Cable/Tipo C",
+    "PRECIO EFECTIVO": 8000,
+    "STOCK": 1,
+    "ESTADO": "OK",
+    "COSTO": 3950
+  },
+  {
+    "CODIGO": 4219,
+    "DESCRIPCION": "Consola de Juegos Retro Portatil 3,5\" R36S",
+    "PRECIO TARJETA": 110400,
+    "CATEGORIA": "Controles/Joystick/Consolas",
+    "PRECIO EFECTIVO": 93800,
+    "STOCK": 0,
+    "ESTADO": "OK",
+    "COSTO": 85840
+  },
+  {
+    "CODIGO": 4218,
+    "DESCRIPCION": "CHICLE CONFIT RELL SANDIA CITRUS BELDENT",
+    "PRECIO TARJETA": 1882,
+    "CATEGORIA": "Yerbas",
+    "PRECIO EFECTIVO": 1600,
+    "STOCK": 1,
+    "ESTADO": "OK",
+    "COSTO": 1020
+  },
+  {
+    "CODIGO": 4217,
+    "DESCRIPCION": "Memoria ram DDR3 8 GB 1666 Mhz",
+    "PRECIO TARJETA": 82350,
+    "CATEGORIA": "Informatica/Tablet",
+    "PRECIO EFECTIVO": 70000,
+    "STOCK": 0,
+    "ESTADO": "OK",
+    "COSTO": 55000
+  },
+  {
+    "CODIGO": 4216,
+    "DESCRIPCION": "Guirnalda estaca solar color calido 22 metros ",
+    "PRECIO TARJETA": 31760,
+    "CATEGORIA": "Iluminacion",
+    "PRECIO EFECTIVO": 27000,
+    "STOCK": 0,
+    "ESTADO": "OK",
+    "COSTO": 14900
+  },
+  {
+    "CODIGO": 4215,
+    "DESCRIPCION": "GUIRNALDA 40 FOCOS MEDIANOS COLOR CALIDO 9 METROS",
+    "PRECIO TARJETA": 17650,
+    "CATEGORIA": "Iluminacion",
+    "PRECIO EFECTIVO": 15000,
+    "STOCK": 0,
+    "ESTADO": "OK",
+    "COSTO": 7500
+  },
+  {
     "CODIGO": 4214,
     "DESCRIPCION": "PASTILLA ACIDA SABOR NARANJA MENTHOPLUS",
     "PRECIO TARJETA": 1882,
@@ -32,7 +112,7 @@
   {
     "CODIGO": 4210,
     "DESCRIPCION": "Alfajor chocolare oreo DDL Triple Milk",
-    "PRECIO TARJETA": 3294,
+    "PRECIO TARJETA": 3529,
     "CATEGORIA": "Golosinas",
     "PRECIO EFECTIVO": 3000,
     "STOCK": 1,
@@ -45,7 +125,7 @@
     "PRECIO TARJETA": 3764,
     "CATEGORIA": "Galletitas",
     "PRECIO EFECTIVO": 3200,
-    "STOCK": 1,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 2100
   },
@@ -55,7 +135,7 @@
     "PRECIO TARJETA": 2588,
     "CATEGORIA": "Bebidas Agua Mineral",
     "PRECIO EFECTIVO": 2200,
-    "STOCK": 1,
+    "STOCK": 7,
     "ESTADO": "OK",
     "COSTO": 1025
   },
@@ -75,7 +155,7 @@
     "PRECIO TARJETA": 2352,
     "CATEGORIA": "Galletitas",
     "PRECIO EFECTIVO": 2000,
-    "STOCK": 1,
+    "STOCK": 3,
     "ESTADO": "OK",
     "COSTO": 1149
   },
@@ -125,7 +205,7 @@
     "PRECIO TARJETA": 2941,
     "CATEGORIA": "Golosinas",
     "PRECIO EFECTIVO": 2500,
-    "STOCK": 4,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 1146.13
   },
@@ -135,7 +215,7 @@
     "PRECIO TARJETA": 1177,
     "CATEGORIA": "Galletitas",
     "PRECIO EFECTIVO": 1000,
-    "STOCK": 3,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 559
   },
@@ -245,7 +325,7 @@
     "PRECIO TARJETA": 7058,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 6000,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 3704.35
   },
@@ -285,7 +365,7 @@
     "PRECIO TARJETA": 48820,
     "CATEGORIA": "Parlantes",
     "PRECIO EFECTIVO": 41500,
-    "STOCK": 0,
+    "STOCK": -1,
     "ESTADO": "OK",
     "COSTO": 25280
   },
@@ -335,7 +415,7 @@
     "PRECIO TARJETA": 22940,
     "CATEGORIA": "Combos",
     "PRECIO EFECTIVO": 19500,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 10700
   },
@@ -365,7 +445,7 @@
     "PRECIO TARJETA": 20760,
     "CATEGORIA": "Auriculares Vincha",
     "PRECIO EFECTIVO": 17600,
-    "STOCK": 6,
+    "STOCK": 5,
     "ESTADO": "OK",
     "COSTO": 10700
   },
@@ -505,7 +585,7 @@
     "PRECIO TARJETA": 1647,
     "CATEGORIA": "Yerbas",
     "PRECIO EFECTIVO": 1400,
-    "STOCK": 4,
+    "STOCK": 3,
     "ESTADO": "OK",
     "COSTO": 705.25
   },
@@ -565,7 +645,7 @@
     "PRECIO TARJETA": 2703,
     "CATEGORIA": "Yerbas",
     "PRECIO EFECTIVO": 2300,
-    "STOCK": 6,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 1500
   },
@@ -615,7 +695,7 @@
     "PRECIO TARJETA": 2590,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 2200,
-    "STOCK": 22,
+    "STOCK": 19,
     "ESTADO": "OK",
     "COSTO": 1358.5
   },
@@ -645,7 +725,7 @@
     "PRECIO TARJETA": 1060,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 900,
-    "STOCK": 6,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 500
   },
@@ -675,7 +755,7 @@
     "PRECIO TARJETA": 3300,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 2800,
-    "STOCK": 8,
+    "STOCK": 7,
     "ESTADO": "OK",
     "COSTO": 1700
   },
@@ -685,7 +765,7 @@
     "PRECIO TARJETA": 1882,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 1600,
-    "STOCK": 6,
+    "STOCK": 3,
     "ESTADO": "OK",
     "COSTO": 891.67
   },
@@ -695,7 +775,7 @@
     "PRECIO TARJETA": 1530,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 1300,
-    "STOCK": 2,
+    "STOCK": 4,
     "ESTADO": "OK",
     "COSTO": 625
   },
@@ -705,7 +785,7 @@
     "PRECIO TARJETA": 1410,
     "CATEGORIA": "Bebidas Agua Mineral",
     "PRECIO EFECTIVO": 1200,
-    "STOCK": 3,
+    "STOCK": 12,
     "ESTADO": "OK",
     "COSTO": 600
   },
@@ -715,7 +795,7 @@
     "PRECIO TARJETA": 4117,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 3500,
-    "STOCK": 1,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 2340
   },
@@ -725,7 +805,7 @@
     "PRECIO TARJETA": 2470,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 2100,
-    "STOCK": 1,
+    "STOCK": 5,
     "ESTADO": "OK",
     "COSTO": 1300
   },
@@ -735,7 +815,7 @@
     "PRECIO TARJETA": 2470,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 2100,
-    "STOCK": 5,
+    "STOCK": 4,
     "ESTADO": "OK",
     "COSTO": 1201.85
   },
@@ -745,7 +825,7 @@
     "PRECIO TARJETA": 2470,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 2100,
-    "STOCK": 4,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 1201.85
   },
@@ -775,7 +855,7 @@
     "PRECIO TARJETA": 2000,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 1700,
-    "STOCK": 5,
+    "STOCK": 4,
     "ESTADO": "OK",
     "COSTO": 1053
   },
@@ -785,7 +865,7 @@
     "PRECIO TARJETA": 2590,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 2200,
-    "STOCK": 2,
+    "STOCK": 10,
     "ESTADO": "OK",
     "COSTO": 1358.5
   },
@@ -795,7 +875,7 @@
     "PRECIO TARJETA": 4117,
     "CATEGORIA": "Bebidas gaseosas",
     "PRECIO EFECTIVO": 3500,
-    "STOCK": 1,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 2340
   },
@@ -805,7 +885,7 @@
     "PRECIO TARJETA": 4470,
     "CATEGORIA": "Bebidas sin gas Saborizadas",
     "PRECIO EFECTIVO": 3800,
-    "STOCK": 1,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 1170
   },
@@ -856,7 +936,7 @@
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 130000,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 100000
   },
   {
@@ -866,7 +946,7 @@
     "CATEGORIA": "Parlantes",
     "PRECIO EFECTIVO": 35000,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 23500
   },
   {
@@ -876,7 +956,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 22000,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 12520
   },
   {
@@ -886,7 +966,7 @@
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 30000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 19900
   },
   {
@@ -896,7 +976,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 21000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 14600
   },
   {
@@ -916,7 +996,7 @@
     "CATEGORIA": "Art. Para mate/café/te",
     "PRECIO EFECTIVO": 5700,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 3400
   },
   {
@@ -926,7 +1006,7 @@
     "CATEGORIA": "Cargadores Tipo C",
     "PRECIO EFECTIVO": 13200,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 7500
   },
   {
@@ -936,7 +1016,7 @@
     "CATEGORIA": "Cable/Tipo C",
     "PRECIO EFECTIVO": 7000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 2500
   },
   {
@@ -956,7 +1036,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 6000,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5000
   },
   {
@@ -966,7 +1046,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 6000,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5000
   },
   {
@@ -1025,7 +1105,7 @@
     "PRECIO TARJETA": 167060,
     "CATEGORIA": "Parlantes",
     "PRECIO EFECTIVO": 142000,
-    "STOCK": 0,
+    "STOCK": -1,
     "ESTADO": "Bajar Precio",
     "COSTO": 114200
   },
@@ -1145,7 +1225,7 @@
     "PRECIO TARJETA": 123530,
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 105000,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "Bajar Precio",
     "COSTO": 71000
   },
@@ -1185,7 +1265,7 @@
     "PRECIO TARJETA": 33880,
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 28800,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "OK",
     "COSTO": 17800
   },
@@ -1195,7 +1275,7 @@
     "PRECIO TARJETA": 6470,
     "CATEGORIA": "Mouse/Pads",
     "PRECIO EFECTIVO": 5500,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "Bajar Precio",
     "COSTO": 2500
   },
@@ -1225,7 +1305,7 @@
     "PRECIO TARJETA": 588.2,
     "CATEGORIA": "Golosinas",
     "PRECIO EFECTIVO": 500,
-    "STOCK": 4,
+    "STOCK": 3,
     "ESTADO": "Bajar Precio",
     "COSTO": 300
   },
@@ -1305,8 +1385,8 @@
     "PRECIO TARJETA": 21180,
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 18000,
-    "STOCK": 1,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 0,
+    "ESTADO": "OK",
     "COSTO": 6800
   },
   {
@@ -1356,7 +1436,7 @@
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 26400,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
+    "ESTADO": "OK",
     "COSTO": 16000
   },
   {
@@ -1586,7 +1666,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 7000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5000
   },
   {
@@ -1636,7 +1716,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 7000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5000
   },
   {
@@ -1646,7 +1726,7 @@
     "CATEGORIA": "Jueguetes niños",
     "PRECIO EFECTIVO": 7000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5000
   },
   {
@@ -1716,7 +1796,7 @@
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 28000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 13000
   },
   {
@@ -1925,7 +2005,7 @@
     "PRECIO TARJETA": 19060,
     "CATEGORIA": "Soportes TV-Smart-Consolas",
     "PRECIO EFECTIVO": 16200,
-    "STOCK": 0,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 9000
   },
@@ -2015,8 +2095,8 @@
     "PRECIO TARJETA": 10000,
     "CATEGORIA": "Informatica/Tablet",
     "PRECIO EFECTIVO": 8500,
-    "STOCK": 1,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 0,
+    "ESTADO": "OK",
     "COSTO": 3850
   },
   {
@@ -2046,7 +2126,7 @@
     "CATEGORIA": "Herramientas",
     "PRECIO EFECTIVO": 19000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 12680
   },
   {
@@ -2135,7 +2215,7 @@
     "PRECIO TARJETA": 9500,
     "CATEGORIA": "Soportes TV-Smart-Consolas",
     "PRECIO EFECTIVO": 8100,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "Bajar Precio",
     "COSTO": 4900
   },
@@ -2246,7 +2326,7 @@
     "CATEGORIA": "Mouse/Pads",
     "PRECIO EFECTIVO": 6800,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 3308.0112000000004
   },
   {
@@ -2295,7 +2375,7 @@
     "PRECIO TARJETA": 13970,
     "CATEGORIA": "Multimedia/Microfonos",
     "PRECIO EFECTIVO": 11900,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "OK",
     "COSTO": 7200
   },
@@ -2366,7 +2446,7 @@
     "CATEGORIA": "Conectividad",
     "PRECIO EFECTIVO": 3000,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
+    "ESTADO": "OK",
     "COSTO": 1500
   },
   {
@@ -2415,8 +2495,8 @@
     "PRECIO TARJETA": 10590,
     "CATEGORIA": "Cargadores Tipo C",
     "PRECIO EFECTIVO": 9000,
-    "STOCK": 1,
-    "ESTADO": "OK",
+    "STOCK": 2,
+    "ESTADO": "Bajar Precio",
     "COSTO": 4200
   },
   {
@@ -2616,7 +2696,7 @@
     "CATEGORIA": "Soportes Celulares",
     "PRECIO EFECTIVO": 7000,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
+    "ESTADO": "OK",
     "COSTO": 4000
   },
   {
@@ -2895,7 +2975,7 @@
     "PRECIO TARJETA": 15400,
     "CATEGORIA": "Multimedia/Microfonos",
     "PRECIO EFECTIVO": 13100,
-    "STOCK": 0,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 7900
   },
@@ -3136,7 +3216,7 @@
     "CATEGORIA": "Informatica/Tablet",
     "PRECIO EFECTIVO": 19800,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 12000
   },
   {
@@ -3375,8 +3455,8 @@
     "PRECIO TARJETA": 12800,
     "CATEGORIA": "Mouse/Pads",
     "PRECIO EFECTIVO": 10900,
-    "STOCK": 4,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 3,
+    "ESTADO": "OK",
     "COSTO": 6500
   },
   {
@@ -3685,7 +3765,7 @@
     "PRECIO TARJETA": 7060,
     "CATEGORIA": "Cables varios",
     "PRECIO EFECTIVO": 6000,
-    "STOCK": 4,
+    "STOCK": 3,
     "ESTADO": "OK",
     "COSTO": 3100
   },
@@ -4076,7 +4156,7 @@
     "CATEGORIA": "Cargadores Tipo C",
     "PRECIO EFECTIVO": 25000,
     "STOCK": 2,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5718.96
   },
   {
@@ -4085,7 +4165,7 @@
     "PRECIO TARJETA": 10830,
     "CATEGORIA": "Electricidad",
     "PRECIO EFECTIVO": 9200,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "OK",
     "COSTO": 5600
   },
@@ -4345,8 +4425,8 @@
     "PRECIO TARJETA": 2350,
     "CATEGORIA": "Audio car/Art auto",
     "PRECIO EFECTIVO": 2000,
-    "STOCK": 2,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 1,
+    "ESTADO": "OK",
     "COSTO": 900
   },
   {
@@ -4395,7 +4475,7 @@
     "PRECIO TARJETA": 105650,
     "CATEGORIA": "Parlantes",
     "PRECIO EFECTIVO": 89800,
-    "STOCK": 0,
+    "STOCK": -1,
     "ESTADO": "Bajar Precio",
     "COSTO": 67000
   },
@@ -4626,7 +4706,7 @@
     "CATEGORIA": "Cables varios",
     "PRECIO EFECTIVO": 12000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 7300
   },
   {
@@ -4745,7 +4825,7 @@
     "PRECIO TARJETA": 21180,
     "CATEGORIA": "Cargadores Tipo C",
     "PRECIO EFECTIVO": 18000,
-    "STOCK": 1,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 10400
   },
@@ -5506,7 +5586,7 @@
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 15700,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 8800
   },
   {
@@ -5765,7 +5845,7 @@
     "PRECIO TARJETA": 12940,
     "CATEGORIA": "Conectividad",
     "PRECIO EFECTIVO": 11000,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 6670
   },
@@ -5935,7 +6015,7 @@
     "PRECIO TARJETA": 58230,
     "CATEGORIA": "Climatizacion",
     "PRECIO EFECTIVO": 49500,
-    "STOCK": 6,
+    "STOCK": 4,
     "ESTADO": "OK",
     "COSTO": 37000
   },
@@ -6035,8 +6115,8 @@
     "PRECIO TARJETA": 23060,
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 19600,
-    "STOCK": 2,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 1,
+    "ESTADO": "OK",
     "COSTO": 7033.312
   },
   {
@@ -6295,7 +6375,7 @@
     "PRECIO TARJETA": 10590,
     "CATEGORIA": "Cargadores Tipo C",
     "PRECIO EFECTIVO": 9000,
-    "STOCK": 8,
+    "STOCK": 6,
     "ESTADO": "OK",
     "COSTO": 3500
   },
@@ -6475,8 +6555,8 @@
     "PRECIO TARJETA": 15000,
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 12800,
-    "STOCK": 3,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 2,
+    "ESTADO": "OK",
     "COSTO": 8500
   },
   {
@@ -6806,7 +6886,7 @@
     "CATEGORIA": "Soportes Celulares",
     "PRECIO EFECTIVO": 8900,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5206.756464
   },
   {
@@ -6825,7 +6905,7 @@
     "PRECIO TARJETA": 18240,
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 15500,
-    "STOCK": 5,
+    "STOCK": 4,
     "ESTADO": "Bajar Precio",
     "COSTO": 11208.015000000001
   },
@@ -7045,7 +7125,7 @@
     "PRECIO TARJETA": 20000,
     "CATEGORIA": "Parlantes",
     "PRECIO EFECTIVO": 17000,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "Bajar Precio",
     "COSTO": 9022
   },
@@ -7135,7 +7215,7 @@
     "PRECIO TARJETA": 3900,
     "CATEGORIA": "Cable/Ligthning",
     "PRECIO EFECTIVO": 3300,
-    "STOCK": 2,
+    "STOCK": 6,
     "ESTADO": "OK",
     "COSTO": 1404.8440875
   },
@@ -7426,7 +7506,7 @@
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 17100,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 10308.375
   },
   {
@@ -7516,8 +7596,8 @@
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 15700,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
-    "COSTO": 5585.540625000001
+    "ESTADO": "OK",
+    "COSTO": 8500
   },
   {
     "CODIGO": 3454,
@@ -7735,7 +7815,7 @@
     "PRECIO TARJETA": 28000,
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 23800,
-    "STOCK": 0,
+    "STOCK": 1,
     "ESTADO": "Bajar Precio",
     "COSTO": 13500
   },
@@ -7776,7 +7856,7 @@
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 9500,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 3197.25
   },
   {
@@ -9595,7 +9675,7 @@
     "PRECIO TARJETA": 10000,
     "CATEGORIA": "Conectividad",
     "PRECIO EFECTIVO": 8500,
-    "STOCK": 5,
+    "STOCK": 4,
     "ESTADO": "OK",
     "COSTO": 5135.445000000001
   },
@@ -11286,7 +11366,7 @@
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 10900,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 7700
   },
   {
@@ -11442,12 +11522,12 @@
   {
     "CODIGO": 3058,
     "DESCRIPCION": "Cortadora de pelo mascotas perro caja chica",
-    "PRECIO TARJETA": 25480,
+    "PRECIO TARJETA": 27000,
     "CATEGORIA": "Art. para mascotas",
-    "PRECIO EFECTIVO": 21700,
+    "PRECIO EFECTIVO": 23000,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
-    "COSTO": 13097.266684425
+    "ESTADO": "OK",
+    "COSTO": 13900
   },
   {
     "CODIGO": 3057,
@@ -12012,10 +12092,10 @@
   {
     "CODIGO": 3000,
     "DESCRIPCION": "Soporte Holder bici HD-71026",
-    "PRECIO TARJETA": 40,
+    "PRECIO TARJETA": 8235,
     "CATEGORIA": "Accesorios para celular",
-    "PRECIO EFECTIVO": 0,
-    "STOCK": 2,
+    "PRECIO EFECTIVO": 7000,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 3544.2715218750004
   },
@@ -14486,7 +14566,7 @@
     "CATEGORIA": "Hogar",
     "PRECIO EFECTIVO": 21500,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 10716.300000000001
   },
   {
@@ -14675,8 +14755,8 @@
     "PRECIO TARJETA": 25290,
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 21500,
-    "STOCK": 3,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 2,
+    "ESTADO": "OK",
     "COSTO": 12844
   },
   {
@@ -15325,7 +15405,7 @@
     "PRECIO TARJETA": 6470,
     "CATEGORIA": "Cables varios",
     "PRECIO EFECTIVO": 5500,
-    "STOCK": 3,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 3200
   },
@@ -15605,7 +15685,7 @@
     "PRECIO TARJETA": 10590,
     "CATEGORIA": "Cargadores Iphone",
     "PRECIO EFECTIVO": 9000,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "Bajar Precio",
     "COSTO": 3191.76
   },
@@ -17695,8 +17775,8 @@
     "PRECIO TARJETA": 1240,
     "CATEGORIA": "Varios",
     "PRECIO EFECTIVO": 1100,
-    "STOCK": 2,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 3,
+    "ESTADO": "OK",
     "COSTO": 111.08346992428854
   },
   {
@@ -17795,7 +17875,7 @@
     "PRECIO TARJETA": 4920,
     "CATEGORIA": "Cargadores Micro USB",
     "PRECIO EFECTIVO": 4200,
-    "STOCK": 3,
+    "STOCK": 4,
     "ESTADO": "OK",
     "COSTO": 1946.675364511501
   },
@@ -18195,7 +18275,7 @@
     "PRECIO TARJETA": 25000,
     "CATEGORIA": "Parlantes",
     "PRECIO EFECTIVO": 21300,
-    "STOCK": 2,
+    "STOCK": 0,
     "ESTADO": "OK",
     "COSTO": 12840
   },
@@ -18786,7 +18866,7 @@
     "CATEGORIA": "Almacenamiento",
     "PRECIO EFECTIVO": 28000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 23354.045752936523
   },
   {
@@ -19202,12 +19282,12 @@
   {
     "CODIGO": 2271,
     "DESCRIPCION": "Pendrive sandisk 64GB",
-    "PRECIO TARJETA": 23160,
+    "PRECIO TARJETA": 33000,
     "CATEGORIA": "Almacenamiento",
-    "PRECIO EFECTIVO": 19700,
+    "PRECIO EFECTIVO": 28100,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
-    "COSTO": 12278.782187151488
+    "ESTADO": "OK",
+    "COSTO": 17500
   },
   {
     "CODIGO": 2270,
@@ -21335,7 +21415,7 @@
     "PRECIO TARJETA": 12290,
     "CATEGORIA": "Cables de red",
     "PRECIO EFECTIVO": 10400,
-    "STOCK": 2,
+    "STOCK": 3,
     "ESTADO": "OK",
     "COSTO": 5079.86154
   },
@@ -22306,7 +22386,7 @@
     "CATEGORIA": "Controles/Joystick/Consolas",
     "PRECIO EFECTIVO": 14500,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 6500
   },
   {
@@ -22385,7 +22465,7 @@
     "PRECIO TARJETA": 15000,
     "CATEGORIA": "Varios",
     "PRECIO EFECTIVO": 12800,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "OK",
     "COSTO": 4550
   },
@@ -22715,7 +22795,7 @@
     "PRECIO TARJETA": 4550,
     "CATEGORIA": "Cable/Tipo C",
     "PRECIO EFECTIVO": 3900,
-    "STOCK": 8,
+    "STOCK": 6,
     "ESTADO": "OK",
     "COSTO": 1500
   },
@@ -24912,9 +24992,9 @@
   {
     "CODIGO": 1692,
     "DESCRIPCION": "Cable de red 30 metros ",
-    "PRECIO TARJETA": 16470,
+    "PRECIO TARJETA": 17880,
     "CATEGORIA": "Cables de red",
-    "PRECIO EFECTIVO": 14000,
+    "PRECIO EFECTIVO": 15200,
     "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 8214.066
@@ -25175,8 +25255,8 @@
     "PRECIO TARJETA": 9880,
     "CATEGORIA": "Multimedia/Microfonos",
     "PRECIO EFECTIVO": 8400,
-    "STOCK": 4,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 3,
+    "ESTADO": "OK",
     "COSTO": 3094.0148988000005
   },
   {
@@ -25925,7 +26005,7 @@
     "PRECIO TARJETA": 12350,
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 10500,
-    "STOCK": 0,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 5000
   },
@@ -26726,8 +26806,8 @@
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 14900,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
-    "COSTO": 4766.3616
+    "ESTADO": "OK",
+    "COSTO": 6900
   },
   {
     "CODIGO": 1502,
@@ -27766,7 +27846,7 @@
     "CATEGORIA": "Art. para Comercios",
     "PRECIO EFECTIVO": 11100,
     "STOCK": 2,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 6500
   },
   {
@@ -28045,8 +28125,8 @@
     "PRECIO TARJETA": 4130,
     "CATEGORIA": "Cables/Micro USB",
     "PRECIO EFECTIVO": 3500,
-    "STOCK": 3,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 2,
+    "ESTADO": "OK",
     "COSTO": 1040.1523720294758
   },
   {
@@ -28175,7 +28255,7 @@
     "PRECIO TARJETA": 7530,
     "CATEGORIA": "Auriculares comunes",
     "PRECIO EFECTIVO": 6400,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 1632.8
   },
@@ -28815,7 +28895,7 @@
     "PRECIO TARJETA": 12500,
     "CATEGORIA": "Accesorios para celular",
     "PRECIO EFECTIVO": 10600,
-    "STOCK": 3,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 5408
   },
@@ -28925,7 +29005,7 @@
     "PRECIO TARJETA": 17200,
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 14600,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "OK",
     "COSTO": 5496.399999999999
   },
@@ -29246,7 +29326,7 @@
     "CATEGORIA": "Soportes TV-Smart-Consolas",
     "PRECIO EFECTIVO": 17700,
     "STOCK": 2,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 10250
   },
   {
@@ -30802,12 +30882,12 @@
   {
     "CODIGO": 1082,
     "DESCRIPCION": "Micro SD 64gb Sandisk 100 MB/s C10",
-    "PRECIO TARJETA": 31760,
+    "PRECIO TARJETA": 38820,
     "CATEGORIA": "Almacenamiento",
-    "PRECIO EFECTIVO": 27000,
+    "PRECIO EFECTIVO": 33000,
     "STOCK": 0,
     "ESTADO": "OK",
-    "COSTO": 12900
+    "COSTO": 17300
   },
   {
     "CODIGO": 1081,
@@ -31286,7 +31366,7 @@
     "CATEGORIA": "Cables varios",
     "PRECIO EFECTIVO": 3500,
     "STOCK": 0,
-    "ESTADO": "Bajar Precio",
+    "ESTADO": "OK",
     "COSTO": 1579.0614952612505
   },
   {
@@ -31365,7 +31445,7 @@
     "PRECIO TARJETA": 8940,
     "CATEGORIA": "Iluminacion",
     "PRECIO EFECTIVO": 7600,
-    "STOCK": 3,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 2265.12
   },
@@ -32485,7 +32565,7 @@
     "PRECIO TARJETA": 15480,
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 13200,
-    "STOCK": 1,
+    "STOCK": 0,
     "ESTADO": "Bajar Precio",
     "COSTO": 4425.876
   },
@@ -33356,7 +33436,7 @@
     "CATEGORIA": "Cables de audio y video",
     "PRECIO EFECTIVO": 10000,
     "STOCK": 0,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 3580.975125
   },
   {
@@ -34666,7 +34746,7 @@
     "CATEGORIA": "Auriculares Inalambricos",
     "PRECIO EFECTIVO": 13200,
     "STOCK": 2,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 4654.26
   },
   {
@@ -35025,7 +35105,7 @@
     "PRECIO TARJETA": 6030,
     "CATEGORIA": "Cables de audio y video",
     "PRECIO EFECTIVO": 5100,
-    "STOCK": 3,
+    "STOCK": 2,
     "ESTADO": "Bajar Precio",
     "COSTO": 1929.375
   },
@@ -35165,8 +35245,8 @@
     "PRECIO TARJETA": 2900,
     "CATEGORIA": "Cables con RCA",
     "PRECIO EFECTIVO": 2500,
-    "STOCK": 5,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 4,
+    "ESTADO": "OK",
     "COSTO": 809.51481
   },
   {
@@ -35961,13 +36041,13 @@
   },
   {
     "CODIGO": 421,
-    "DESCRIPCION": "Interlock 8 (cable de play, trandormador notebook, radios)",
-    "PRECIO TARJETA": 5300,
+    "DESCRIPCION": "Interlock 8 power \" ocho \" (cable de play, trandormador notebook, radios)",
+    "PRECIO TARJETA": 4820,
     "CATEGORIA": "Cables varios",
-    "PRECIO EFECTIVO": 4500,
-    "STOCK": 1,
+    "PRECIO EFECTIVO": 4100,
+    "STOCK": 0,
     "ESTADO": "Bajar Precio",
-    "COSTO": 2821.41
+    "COSTO": 4100
   },
   {
     "CODIGO": 420,
@@ -36115,8 +36195,8 @@
     "PRECIO TARJETA": 1170,
     "CATEGORIA": "Pilas y baterias",
     "PRECIO EFECTIVO": 1000,
-    "STOCK": 7,
-    "ESTADO": "Bajar Precio",
+    "STOCK": 6,
+    "ESTADO": "OK",
     "COSTO": 863.2
   },
   {
@@ -36226,7 +36306,7 @@
     "CATEGORIA": "Materiales Electricos",
     "PRECIO EFECTIVO": 2700,
     "STOCK": 1,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 1585.44945
   },
   {
@@ -36795,7 +36875,7 @@
     "PRECIO TARJETA": 8820,
     "CATEGORIA": "Cables de audio y video",
     "PRECIO EFECTIVO": 7500,
-    "STOCK": 3,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 4327.83
   },
@@ -37396,7 +37476,7 @@
     "CATEGORIA": "Auriculares Vincha Inalambricos",
     "PRECIO EFECTIVO": 11400,
     "STOCK": 2,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 5256.576
   },
   {
@@ -37445,7 +37525,7 @@
     "PRECIO TARJETA": 0,
     "CATEGORIA": "Controles/Joystick/Consolas",
     "PRECIO EFECTIVO": 0,
-    "STOCK": 949,
+    "STOCK": 948,
     "ESTADO": "OK",
     "COSTO": 0
   },
@@ -37535,7 +37615,7 @@
     "PRECIO TARJETA": 22610,
     "CATEGORIA": "Controles/Joystick/Consolas",
     "PRECIO EFECTIVO": 19200,
-    "STOCK": 0,
+    "STOCK": 2,
     "ESTADO": "Bajar Precio",
     "COSTO": 10100
   },
@@ -37585,7 +37665,7 @@
     "PRECIO TARJETA": 24000,
     "CATEGORIA": "Soportes TV-Smart-Consolas",
     "PRECIO EFECTIVO": 20400,
-    "STOCK": 4,
+    "STOCK": 2,
     "ESTADO": "OK",
     "COSTO": 8774
   },
@@ -37626,7 +37706,7 @@
     "CATEGORIA": "Accesorios para celular",
     "PRECIO EFECTIVO": 3300,
     "STOCK": 3,
-    "ESTADO": "OK",
+    "ESTADO": "Bajar Precio",
     "COSTO": 2000
   },
   {
@@ -37765,7 +37845,7 @@
     "PRECIO TARJETA": 12660,
     "CATEGORIA": "Conectividad",
     "PRECIO EFECTIVO": 10800,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 4900
   },
@@ -37825,7 +37905,7 @@
     "PRECIO TARJETA": 8940,
     "CATEGORIA": "Conectividad",
     "PRECIO EFECTIVO": 7600,
-    "STOCK": 2,
+    "STOCK": 1,
     "ESTADO": "OK",
     "COSTO": 3500
   },
@@ -37992,12 +38072,12 @@
   {
     "CODIGO": 83,
     "DESCRIPCION": "Memoria Micro SD 32 Sandisk Ultra",
-    "PRECIO TARJETA": 22310,
+    "PRECIO TARJETA": 24470,
     "CATEGORIA": "Almacenamiento",
-    "PRECIO EFECTIVO": 19000,
+    "PRECIO EFECTIVO": 20800,
     "STOCK": 0,
     "ESTADO": "OK",
-    "COSTO": 11500
+    "COSTO": 13500
   },
   {
     "CODIGO": 82,
