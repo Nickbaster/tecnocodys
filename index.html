@@ -36,6 +36,12 @@ header {
     margin-bottom: 5px;
 }
 
+.logo-img {
+    max-width: 280px;
+    height: auto;
+    border-radius: 4px;
+}
+
 header p.subtitulo {
     margin: 5px 0 10px 0;
     color: #94a3b8;
@@ -548,10 +554,13 @@ header p.subtitulo {
     background: #1e293b;
 }
 
-.btn-carrito:disabled {
-    background: #cbd5e1;
-    color: #64748b;
-    cursor: not-allowed;
+.btn-carrito.sin-stock-btn {
+    background: #475569;
+    color: #f8fafc;
+}
+
+.btn-carrito.sin-stock-btn:hover {
+    background: #334155;
 }
 
 /* =========================
@@ -595,6 +604,28 @@ header p.subtitulo {
 
 .cerrar-modal:hover {
     color: #0f172a;
+}
+
+.aviso-carrito-sinstock {
+    background: #fef3c7;
+    color: #92400e;
+    border: 1px solid #f59e0b;
+    padding: 8px 10px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.tag-item-sinstock {
+    display: inline-block;
+    background: #fee2e2;
+    color: #b91c1c;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 6px;
+    margin-left: 4px;
 }
 
 /* =========================
@@ -739,18 +770,84 @@ header p.subtitulo {
 }
 
 /* =========================
-   RESPONSIVE
+   RESPONSIVE (COMPACTO EN CELULAR)
 ========================= */
 
 @media (max-width: 600px) {
 
     header {
-        padding: 15px 10px;
+        padding: 8px 54px 8px 10px;
+    }
+
+    .logo-contenedor {
+        margin-bottom: 2px;
+    }
+
+    .logo-img {
+        max-width: 165px;
+    }
+
+    header p.subtitulo {
+        display: none;
+    }
+
+    .secciones-negocio {
+        gap: 6px;
+        margin: 5px 0;
+    }
+
+    .seccion-btn {
+        padding: 5px 12px;
+        font-size: 12px;
+        border-radius: 16px;
+    }
+
+    .sucursales-contenedor {
+        flex-direction: row;
+        gap: 4px;
+        margin: 4px 0 6px 0;
+    }
+
+    .sucursal-item {
+        font-size: 9.5px;
+        padding: 2px 7px;
+        border-radius: 10px;
+    }
+
+    .buscador-contenedor {
+        width: 100%;
+        margin: 6px auto 0 auto;
     }
 
     #buscar {
+        font-size: 14px;
+        padding: 8px 34px 8px 14px;
+        border-radius: 20px;
+    }
+
+    #limpiar-buscar {
+        right: 10px;
         font-size: 16px;
-        padding: 12px 40px 12px 15px;
+        padding: 2px;
+    }
+
+    .aviso-modo {
+        margin: 4px auto 0 auto;
+        padding: 4px 8px;
+        font-size: 10px;
+    }
+
+    .categorias-wrapper {
+        margin: 8px 10px 4px 10px;
+    }
+
+    .ordenamiento {
+        padding: 4px 10px 8px 10px;
+    }
+
+    #contadorProductos {
+        margin-top: 8px;
+        font-size: 12px;
     }
 
     .productos {
@@ -826,8 +923,8 @@ header p.subtitulo {
     }
 
     .btn-carrito {
-        font-size: 12px;
-        padding: 8px;
+        font-size: 11px;
+        padding: 8px 6px;
         margin-top: 6px;
     }
 
@@ -836,27 +933,22 @@ header p.subtitulo {
     }
 
     .categorias {
-        padding: 10px 15px !important;
-    }
-
-    .sucursales-contenedor {
-        flex-direction: column;
-        gap: 6px;
+        padding: 8px 10px !important;
     }
 
     .carrito-barra {
-        top: 15px;
-        right: 15px;
-        width: 45px;
-        height: 45px;
-        font-size: 20px;
+        top: 10px;
+        right: 10px;
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
     }
 
     #cantidadCarrito {
         top: -3px;
         right: -3px;
-        font-size: 11px;
-        padding: 1px 6px;
+        font-size: 10px;
+        padding: 1px 5px;
     }
 }
 
@@ -871,7 +963,7 @@ header p.subtitulo {
         <img
             src="logo.jpg"
             alt="Tecnocodys"
-            style="max-width: 280px; height: auto; border-radius: 4px;"
+            class="logo-img"
         >
     </div>
 
@@ -892,11 +984,11 @@ header p.subtitulo {
     <div class="sucursales-contenedor">
 
         <p class="sucursal-item">
-            📍 Casa Central: Gil 87, casi Mansilla • Santa Rosa, LP
+            📍 Gil 87, casi Mansilla • Santa Rosa, LP
         </p>
 
         <p class="sucursal-item">
-            📍 Sucursal: Av. San Martín 702, esq. Urquiza
+            📍 Av. San Martín 702, esq. Urquiza
         </p>
 
     </div>
@@ -1513,7 +1605,7 @@ function renderizarPagina() {
         const precioAlerta = estadoNorm === "bajar precio" ? "codigo-alerta" : "";
 
         const botonCarrito = productoSinStock
-            ? `<button class="btn-carrito" disabled>🚫 Sin stock</button>`
+            ? `<button class="btn-carrito sin-stock-btn" onclick="agregarAlCarrito('${producto.CODIGO}')">➕ Carrito (sin stock)</button>`
             : `<button class="btn-carrito" onclick="agregarAlCarrito('${producto.CODIGO}')">🛒 Agregar al carrito</button>`;
 
         const tagSinStock = productoSinStock ? `<div class="sin-stock-tag">SIN STOCK</div>` : "";
@@ -1593,7 +1685,7 @@ function abrirFicha(codigo) {
     const mensajeFicha = encodeURIComponent(`Hola, consulto por ${producto.DESCRIPCION} (${producto.CODIGO})`);
 
     const avisoSinStock = productoSinStock
-        ? `<div style="background:#fee2e2; color:#b91c1c; border:1px solid #fecaca; padding:10px; border-radius:10px; text-align:center; font-weight:bold; margin:10px 0;">🚫 PRODUCTO SIN STOCK</div>`
+        ? `<div style="background:#fee2e2; color:#b91c1c; border:1px solid #fecaca; padding:10px; border-radius:10px; text-align:center; font-weight:bold; margin:10px 0;">🚫 FIGURA SIN STOCK EN WEB</div>`
         : "";
 
     contenedorFicha.innerHTML = `
@@ -1624,6 +1716,9 @@ function abrirFicha(codigo) {
                 </p>
                 ${costoFichaHtml}
             </div>
+            <button class="btn-carrito" onclick="agregarAlCarrito('${producto.CODIGO}')" style="padding:12px; font-size:15px; margin-top:6px;">
+                ${productoSinStock ? "➕ Sumar al carrito (sin stock en web)" : "🛒 Agregar al carrito"}
+            </button>
             <a class="btn-whatsapp-ficha" href="https://wa.me/${numeroWhatsApp}?text=${mensajeFicha}" target="_blank" style="margin-top:10px; padding:12px;">
                 📲 Consultar por WhatsApp
             </a>
@@ -1651,11 +1746,6 @@ function agregarAlCarrito(codigo) {
 
     const producto = todosLosProductos.find(p => String(p.CODIGO) === String(codigo));
     if (!producto) return;
-
-    if (!tieneStock(producto)) {
-        alert("Este producto no tiene stock disponible.");
-        return;
-    }
 
     carrito.push(producto);
     localStorage.setItem("carrito", JSON.stringify(carrito));
@@ -1697,9 +1787,19 @@ function verCarrito() {
 
     let totalEfectivo = 0;
     let totalTarjeta = 0;
+    const tieneAlgunSinStock = carrito.some(p => !tieneStock(p));
+
+    if (tieneAlgunSinStock) {
+        lista.innerHTML += `
+            <div class="aviso-carrito-sinstock">
+                ⚠️ Hay ítems marcados como "Sin stock en web" sumados en este total.
+            </div>
+        `;
+    }
 
     carrito.forEach((producto, indice) => {
 
+        const sinStockItem = !tieneStock(producto);
         const precioEf = Number(producto["PRECIO EFECTIVO"] || producto.PRECIO_EFECTIVO || 0);
         const precioTarjRaw = producto.PRECIO || producto["PRECIO TARJ"] || producto.PRECIO_TARJ || producto["PRECIO TARJETA"] || producto.PRECIO_TARJETA || 0;
         const precioTarj = Number(precioTarjRaw);
@@ -1707,10 +1807,12 @@ function verCarrito() {
         totalEfectivo += precioEf;
         totalTarjeta += precioTarj;
 
+        const badgeSinStock = sinStockItem ? `<span class="tag-item-sinstock">SIN STOCK EN WEB</span>` : "";
+
         lista.innerHTML += `
             <p style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #eee; padding:8px 0; margin:5px 0;">
                 <span>
-                    <strong>${indice + 1}.</strong> ${producto.DESCRIPCION}
+                    <strong>${indice + 1}.</strong> ${producto.DESCRIPCION} ${badgeSinStock}
                     <br>
                     <small style="color:#16a34a; font-weight:bold;">Ef: $ ${precioEf.toLocaleString("es-AR")}</small> | 
                     <small style="color:#64748b;">Tarj: $ ${precioTarj.toLocaleString("es-AR")}</small>
@@ -1760,6 +1862,7 @@ function enviarCarritoWhatsapp() {
     let totalTarjeta = 0;
 
     carrito.forEach((producto, indice) => {
+        const sinStockItem = !tieneStock(producto);
         const precioEf = Number(producto["PRECIO EFECTIVO"] || producto.PRECIO_EFECTIVO || 0);
         const precioTarjRaw = producto.PRECIO || producto["PRECIO TARJ"] || producto.PRECIO_TARJ || producto["PRECIO TARJETA"] || producto.PRECIO_TARJETA || 0;
         const precioTarj = Number(precioTarjRaw);
@@ -1767,7 +1870,8 @@ function enviarCarritoWhatsapp() {
         totalEfectivo += precioEf;
         totalTarjeta += precioTarj;
 
-        mensaje += `${indice + 1}. ${producto.DESCRIPCION} (${producto.CODIGO})\n   └ Ef: $ ${precioEf.toLocaleString("es-AR")} | Tarj: $ ${precioTarj.toLocaleString("es-AR")}\n`;
+        const notaStock = sinStockItem ? " [Sin stock en web]" : "";
+        mensaje += `${indice + 1}. ${producto.DESCRIPCION} (${producto.CODIGO})${notaStock}\n   └ Ef: $ ${precioEf.toLocaleString("es-AR")} | Tarj: $ ${precioTarj.toLocaleString("es-AR")}\n`;
     });
 
     mensaje += `\nTotal productos: ${carrito.length}`;
