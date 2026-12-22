@@ -1159,4 +1159,992 @@ header p.subtitulo {
         height="26px"
     >
 
-        <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.1
+        <path d="M7 18c-1.1 0-1.99.9-1.99 2S5.9 22 7 22s2-.9 2-2-.9-2-2-2zM1 2v2h2l3.6 7.59-1.35 2.45c-.16.28-.25.61-.25.96 0 1.1.9 2 2 2h12v-2H7.42c-.14 0-.25-.11-.25-.25l.03-.12.9-1.63h7.45c.75 0 1.41-.41 1.75-1.03l3.58-6.49c.08-.14.12-.31.12-.48-.08-.55-.45-1-1-1H5.21l-.94-2H1zm16 16c-1.1 0-1.99.9-1.99 2s.89 2 1.99 2 2-.9 2-2-.89-2-1.99-2z"/>
+
+    </svg>
+
+    <span id="cantidadCarrito">
+        0
+    </span>
+
+</div>
+
+
+<!-- =========================
+     CATEGORÍAS
+========================= -->
+
+<div
+    class="categorias-wrapper"
+    style="position: relative; display: flex; align-items: center;"
+>
+
+    <button
+        class="flecha-btn izq"
+        onclick="deslizarCategorias('izquierda')"
+    >
+        ❮
+    </button>
+
+    <div
+        id="categorias"
+        class="categorias"
+    ></div>
+
+    <button
+        class="flecha-btn der"
+        onclick="deslizarCategorias('derecha')"
+    >
+        ❯
+    </button>
+
+</div>
+
+
+<!-- =========================
+     ORDEN
+========================= -->
+
+<div class="ordenamiento">
+
+    <button
+        class="orden-btn activo"
+        id="btn-predeterminado"
+        onclick="cambiarOrden('predeterminado')"
+    >
+        Por defecto
+    </button>
+
+    <button
+        class="orden-btn"
+        id="btn-baratos"
+        onclick="cambiarOrden('baratos')"
+    >
+        Más baratos
+    </button>
+
+    <button
+        class="orden-btn"
+        id="btn-caros"
+        onclick="cambiarOrden('caros')"
+    >
+        Más caros
+    </button>
+
+    <button
+        class="orden-btn"
+        id="btn-az"
+        onclick="cambiarOrden('az')"
+    >
+        A-Z
+    </button>
+
+    <button
+        class="orden-btn"
+        id="btn-za"
+        onclick="cambiarOrden('za')"
+    >
+        Z-A
+    </button>
+
+</div>
+
+
+<!-- =========================
+     PRODUCTOS
+========================= -->
+
+<div
+    class="productos"
+    id="productos"
+></div>
+
+
+<!-- =========================
+     MODAL CARRITO
+========================= -->
+
+<div
+    id="modalCarrito"
+    class="modal-carrito"
+>
+
+    <div class="modal-contenido">
+
+        <span
+            class="cerrar-modal"
+            onclick="cerrarCarrito()"
+        >
+            ✖
+        </span>
+
+        <div class="carrito-header-acciones">
+            <h2>🛒 Mi Carrito</h2>
+            <button
+                class="btn-vaciar-carrito"
+                onclick="vaciarCarrito()"
+            >
+                🗑️ Vaciar carrito
+            </button>
+        </div>
+
+        <div class="carga-codigo-box">
+            <label for="inputCodigoCarrito">➕ Cargar producto al carrito por código</label>
+            <div class="carga-codigo-fila">
+                <input
+                    type="text"
+                    id="inputCodigoCarrito"
+                    placeholder="Ej: 1045"
+                    onkeydown="if(event.key==='Enter'){ event.preventDefault(); agregarPorCodigoCarrito(); }"
+                >
+                <button
+                    type="button"
+                    class="btn-sumar-codigo"
+                    onclick="agregarPorCodigoCarrito()"
+                >
+                    Sumar
+                </button>
+            </div>
+            <div id="estadoCodigoCarrito" class="estado-codigo"></div>
+        </div>
+
+        <div id="listaCarrito"></div>
+
+        <div class="destino-cliente-box">
+            <label for="numeroClienteWhatsapp">📱 Número del cliente para enviarle el detalle</label>
+            <input
+                type="tel"
+                id="numeroClienteWhatsapp"
+                placeholder="Ej: 2954123456 o 5492954123456"
+            >
+            <div class="destino-cliente-ayuda">
+                Si lo dejás vacío, envía a tu número predeterminado (5492954736933).
+            </div>
+        </div>
+
+        <button
+            class="btn-whatsapp-carrito"
+            onclick="enviarCarritoWhatsapp()"
+        >
+            📲 Enviar pedido por WhatsApp
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     MODAL FICHA
+========================= -->
+
+<div
+    id="modalFicha"
+    class="modal-ficha"
+>
+
+    <div class="modal-contenido">
+
+        <span
+            class="cerrar-modal"
+            onclick="cerrarFicha()"
+        >
+            ✖
+        </span>
+
+        <div id="contenidoFicha"></div>
+
+    </div>
+
+</div>
+
+
+<!-- =========================
+     PAGINACIÓN
+========================= -->
+
+<div class="paginacion-contenedor">
+
+    <button
+        id="btnCargarMas"
+        class="btn-cargar-mas"
+        style="display: none;"
+    >
+        Cargar más productos
+    </button>
+
+</div>
+
+
+<script>
+
+/* =========================
+   CONFIGURACIÓN
+========================= */
+
+const numeroWhatsApp = "5492954736933";
+
+const categoriasKiosco = ["BUDINES Y PAN DULCES", "YERBAS", "CARAMELOS", "CHICLE", "GOLOSINAS", "SANDWICH", "BEBIDAS", "KIOSCO", "GALLETITAS"];
+
+
+/* =========================
+   VARIABLES
+========================= */
+
+let todosLosProductos = [];
+let productosFiltrados = [];
+let seccionActiva = "tecnologia";
+let categoriaActiva = "Todas";
+let textoBusqueda = "";
+let ordenActivo = "predeterminado";
+let modoStock0 = false;
+let modoCosto0 = false;
+
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+const productosPorPagina = 24;
+let paginaActual = 1;
+
+
+/* =========================
+   CARRITO AL CARGAR
+========================= */
+
+window.addEventListener("load", () => {
+    document.getElementById("cantidadCarrito").textContent = carrito.length;
+});
+
+
+/* =========================
+   CAMBIAR SECCIÓN
+========================= */
+
+function cambiarSeccion(seccion) {
+    seccionActiva = seccion;
+    categoriaActiva = "Todas";
+    paginaActual = 1;
+
+    if (seccion === "tecnologia") {
+        document.getElementById("btnSeccionTecno").classList.add("activa");
+        document.getElementById("btnSeccionKiosco").classList.remove("activa");
+        document.getElementById("subtituloHeader").textContent = "Catálogo de tecnología";
+    } else {
+        document.getElementById("btnSeccionKiosco").classList.add("activa");
+        document.getElementById("btnSeccionTecno").classList.remove("activa");
+        document.getElementById("subtituloHeader").textContent = "Catálogo de Kiosco y Almacén";
+    }
+
+    crearCategorias(todosLosProductos);
+    filtrarProductos();
+}
+
+
+/* =========================
+   DESLIZAR CATEGORÍAS
+========================= */
+
+function deslizarCategorias(direccion) {
+    const contenedor = document.getElementById("categorias");
+    const distancia = 200;
+    if (direccion === "izquierda") {
+        contenedor.scrollLeft -= distancia;
+    } else {
+        contenedor.scrollLeft += distancia;
+    }
+}
+
+
+/* =========================
+   FORMATEAR COSTO
+========================= */
+
+function obtenerCostoFormateado(producto) {
+    if (!producto) return "Sin dato";
+    const costoRaw = producto.COSTO !== undefined ? producto.COSTO : producto.costo;
+
+    if (costoRaw === undefined || costoRaw === null || String(costoRaw).trim() === "") {
+        return "Sin dato";
+    }
+
+    const numero = Number(costoRaw);
+    if (!Number.isNaN(numero)) {
+        return `$ ${numero.toLocaleString("es-AR", { minimumFractionDigits: 0, maximumFractionDigits: 2 })}`;
+    }
+
+    return String(costoRaw);
+}
+
+
+/* =========================
+   CARGAR PRODUCTOS
+========================= */
+
+async function cargarProductos() {
+
+    try {
+        const respuesta = await fetch("productos.json");
+        const productos = await respuesta.json();
+
+        todosLosProductos = productos;
+
+        crearCategorias(todosLosProductos);
+        filtrarProductos();
+
+        const inputBuscar = document.getElementById("buscar");
+        const botonLimpiar = document.getElementById("limpiar-buscar");
+
+        inputBuscar.addEventListener("input", function() {
+
+            const texto = this.value.toLowerCase().trim();
+
+            modoStock0 = texto.includes("stock0");
+            modoCosto0 = texto.includes("costo0");
+
+            textoBusqueda = texto
+                .replace(/stock0/g, "")
+                .replace(/costo0/g, "")
+                .trim();
+
+            botonLimpiar.style.display = texto !== "" ? "block" : "none";
+
+            document.getElementById("avisoStock0").style.display = modoStock0 ? "block" : "none";
+            document.getElementById("avisoCosto0").style.display = modoCosto0 ? "block" : "none";
+
+            paginaActual = 1;
+            filtrarProductos();
+        });
+
+
+        botonLimpiar.addEventListener("click", function() {
+
+            inputBuscar.value = "";
+            textoBusqueda = "";
+            modoStock0 = false;
+            modoCosto0 = false;
+
+            botonLimpiar.style.display = "none";
+            document.getElementById("avisoStock0").style.display = "none";
+            document.getElementById("avisoCosto0").style.display = "none";
+
+            paginaActual = 1;
+            filtrarProductos();
+            inputBuscar.focus();
+        });
+
+        document.getElementById("btnCargarMas").addEventListener("click", function() {
+            paginaActual++;
+            renderizarPagina();
+        });
+
+    } catch (error) {
+        console.error("Error cargando productos:", error);
+        document.getElementById("productos").innerHTML = `
+            <div style="grid-column:1/-1; text-align:center; padding:40px; color:#ef4444;">
+                <h3>⚠️ No se pudieron cargar los productos</h3>
+                <p>Revisá que productos.json esté disponible.</p>
+            </div>
+        `;
+    }
+}
+
+
+/* =========================
+   FUNCIÓN STOCK
+========================= */
+
+function tieneStock(producto) {
+    if (!producto) return false;
+    const stockVal = producto.STOCK !== undefined ? producto.STOCK : producto.stock;
+    return !(
+        stockVal === 0 ||
+        stockVal === "0" ||
+        stockVal === false ||
+        stockVal === null ||
+        stockVal === undefined
+    );
+}
+
+
+/* =========================
+   VALIDAR SI ES DE KIOSCO
+========================= */
+
+function esDeKiosco(producto) {
+    const cat = String(producto.CATEGORIA || "").toUpperCase();
+    return categoriasKiosco.some(kioscoCat => cat.includes(kioscoCat));
+}
+
+
+/* =========================
+   CATEGORÍAS
+========================= */
+
+function activarategoriaBtn(botonSeleccionado) {
+    document.querySelectorAll(".categoria-btn").forEach(btn => btn.classList.remove("activa"));
+    botonSeleccionado.classList.add("activa");
+}
+
+
+function crearCategorias(productos) {
+
+    const contenedorCategorias = document.getElementById("categorias");
+    contenedorCategorias.innerHTML = "";
+
+    const productosDeSeccion = productos.filter(p => {
+        return seccionActiva === "kiosco" ? esDeKiosco(p) : !esDeKiosco(p);
+    });
+
+    const categoriesList = [...new Set(
+        productosDeSeccion.map(p => p.CATEGORIA).filter(c => c)
+    )].sort();
+
+    const btnTodas = document.createElement("button");
+    btnTodas.className = "categoria-btn activa";
+    btnTodas.textContent = "Todas";
+
+    btnTodas.onclick = () => {
+        activarategoriaBtn(btnTodas);
+        categoriaActiva = "Todas";
+        paginaActual = 1;
+        filtrarProductos();
+    };
+
+    contenedorCategorias.appendChild(btnTodas);
+
+    categoriesList.forEach(categoria => {
+
+        const boton = document.createElement("button");
+        boton.className = "categoria-btn";
+        boton.textContent = categoria;
+
+        boton.onclick = () => {
+            activarategoriaBtn(boton);
+            categoriaActiva = categoria;
+            paginaActual = 1;
+            filtrarProductos();
+        };
+
+        contenedorCategorias.appendChild(boton);
+    });
+}
+
+
+/* =========================
+   ORDEN
+========================= */
+
+function cambiarOrden(tipo) {
+
+    ordenActivo = tipo;
+
+    document.querySelectorAll(".orden-btn").forEach(btn => btn.classList.remove("activo"));
+
+    if (tipo === "predeterminado") document.getElementById("btn-predeterminado").classList.add("activo");
+    if (tipo === "baratos") document.getElementById("btn-baratos").classList.add("activo");
+    if (tipo === "caros") document.getElementById("btn-caros").classList.add("activo");
+    if (tipo === "az") document.getElementById("btn-az").classList.add("activo");
+    if (tipo === "za") document.getElementById("btn-za").classList.add("activo");
+
+    paginaActual = 1;
+    filtrarProductos();
+}
+
+
+/* =========================
+   FILTRAR PRODUCTOS
+========================= */
+
+function filtrarProductos() {
+
+    if (modoStock0) {
+        productosFiltrados = [...todosLosProductos];
+    } else {
+        productosFiltrados = todosLosProductos.filter(producto => tieneStock(producto));
+    }
+
+    if (textoBusqueda === "") {
+        productosFiltrados = productosFiltrados.filter(producto => {
+            const esKioscoItem = esDeKiosco(producto);
+            return seccionActiva === "kiosco" ? esKioscoItem : !esKioscoItem;
+        });
+    }
+
+    if (textoBusqueda !== "") {
+        productosFiltrados = productosFiltrados.filter(producto => {
+            const codigo = String(producto.CODIGO || "").toLowerCase();
+            const descripcion = String(producto.DESCRIPCION || "").toLowerCase();
+            return codigo.includes(textoBusqueda) || descripcion.includes(textoBusqueda);
+        });
+    }
+
+    if (categoriaActiva !== "Todas") {
+        productosFiltrados = productosFiltrados.filter(producto => producto.CATEGORIA === categoriaActiva);
+    }
+
+    if (ordenActivo === "baratos") {
+        productosFiltrados.sort((a, b) => {
+            const pA = Number(a["PRECIO EFECTIVO"] || a.PRECIO_EFECTIVO || 0);
+            const pB = Number(b["PRECIO EFECTIVO"] || b.PRECIO_EFECTIVO || 0);
+            return pA - pB;
+        });
+    } else if (ordenActivo === "caros") {
+        productosFiltrados.sort((a, b) => {
+            const pA = Number(a["PRECIO EFECTIVO"] || a.PRECIO_EFECTIVO || 0);
+            const pB = Number(b["PRECIO EFECTIVO"] || b.PRECIO_EFECTIVO || 0);
+            return pB - pA;
+        });
+    } else if (ordenActivo === "az") {
+        productosFiltrados.sort((a, b) => String(a.DESCRIPCION || "").localeCompare(String(b.DESCRIPCION || "")));
+    } else if (ordenActivo === "za") {
+        productosFiltrados.sort((a, b) => String(b.DESCRIPCION || "").localeCompare(String(a.DESCRIPCION || "")));
+    }
+
+    paginaActual = 1;
+    document.getElementById("productos").innerHTML = "";
+    renderizarPagina();
+}
+
+
+/* =========================
+   RENDERIZAR PANTALLA
+========================= */
+
+function renderizarPagina() {
+
+    const contenedor = document.getElementById("productos");
+    const btnCargarMas = document.getElementById("btnCargarMas");
+
+    let textoContador = `${productosFiltrados.length} productos encontrados`;
+    const modosActivos = [];
+    if (modoStock0) modosActivos.push("incluyendo sin stock");
+    if (modoCosto0) modosActivos.push("con costo visible");
+    if (modosActivos.length > 0) textoContador += ` — ${modosActivos.join(" / ")}`;
+
+    const tieneCandado = modoStock0 || modoCosto0;
+    document.getElementById("contadorProductos").innerHTML = tieneCandado ? `🔒 ${textoContador}` : textoContador;
+
+    if (productosFiltrados.length === 0) {
+        contenedor.innerHTML = `
+            <div style="grid-column:1/-1; text-align:center; padding:40px 20px; color:#64748b;">
+                <span style="font-size:48px;">🔍</span>
+                <h3 style="margin-top:10px; color:#334155;">No se encontraron productos</h3>
+                <p style="font-size:14px;">Intentá escribirlo de otra forma o cambiá de sección arriba.</p>
+            </div>
+        `;
+        btnCargarMas.style.display = "none";
+        return;
+    }
+
+    const fin = paginaActual * productosPorPagina;
+    const inicio = fin - productosPorPagina;
+    const tandaActual = productosFiltrados.slice(inicio, fin);
+
+    tandaActual.forEach(producto => {
+
+        const productoSinStock = !tieneStock(producto);
+
+        const precioTarjetaRaw = producto.PRECIO || producto["PRECIO TARJ"] || producto.PRECIO_TARJ || producto["PRECIO TARJETA"] || producto.PRECIO_TARJETA;
+        const precioTarjetaFormateado = precioTarjetaRaw
+            ? `$ ${Number(precioTarjetaRaw).toLocaleString("es-AR", { minimumFractionDigits: 0 })}`
+            : "Consulte";
+
+        const precioEfectivoRaw = producto["PRECIO EFECTIVO"] || producto.PRECIO_EFECTIVO;
+        const precioEfectivoFormateado = precioEfectivoRaw
+            ? `$ ${Number(precioEfectivoRaw).toLocaleString("es-AR", { minimumFractionDigits: 0 })}`
+            : "Consulte";
+
+        const costoHtml = modoCosto0
+            ? `<div class="costo-badge">💼 Costo: ${obtenerCostoFormateado(producto)}</div>`
+            : "";
+
+        const estadoNorm = String(producto.ESTADO || producto.Estado || producto.estado || "").toLowerCase();
+        const precioAlerta = estadoNorm === "bajar precio" ? "codigo-alerta" : "";
+
+        const botonCarrito = productoSinStock
+            ? `<button class="btn-carrito sin-stock-btn" onclick="agregarAlCarrito('${producto.CODIGO}')">➕ Carrito (sin stock)</button>`
+            : `<button class="btn-carrito" onclick="agregarAlCarrito('${producto.CODIGO}')">🛒 Agregar al carrito</button>`;
+
+        const tagSinStock = productoSinStock ? `<div class="sin-stock-tag">SIN STOCK</div>` : "";
+
+        contenedor.innerHTML += `
+            <div class="card">
+                <div class="card-click" onclick="abrirFicha('${producto.CODIGO}')">
+                    <div class="categoria-tag">${producto.CATEGORIA || 'Gral'}</div>
+                    ${tagSinStock}
+                    <img
+                        src="fotos/${producto.CODIGO}.jpg"
+                        alt="${producto.DESCRIPCION}"
+                        onerror="this.onerror=null; this.src='https://placehold.co/400x300/e2e8f0/64748b?text=Sin+imagen+disponible';"
+                    >
+                    <div class="info">
+                        <h3>${producto.DESCRIPCION}</h3>
+                        <p class="codigo-texto ${precioAlerta}">Código: ${producto.CODIGO}</p>
+                        <div class="contenedor-precios">
+                            <p class="precio-efectivo">
+                                ${precioEfectivoFormateado}
+                                <span style="font-size:12px; font-weight:600; color:#475569;">Efectivo</span>
+                            </p>
+                            <p class="precio-tarjeta">
+                                Tarjeta, CrediAPP, Go Cuotas: ${precioTarjetaFormateado}
+                            </p>
+                            ${costoHtml}
+                        </div>
+                    </div>
+                </div>
+                <div class="botones-tarjeta">
+                    <button class="btn-ver-mas" onclick="abrirFicha('${producto.CODIGO}')">🔍 Ver Ficha</button>
+                    ${botonCarrito}
+                </div>
+            </div>
+        `;
+    });
+
+    if (fin < productosFiltrados.length) {
+        btnCargarMas.style.display = "inline-block";
+    } else {
+        btnCargarMas.style.display = "none";
+    }
+}
+
+
+/* =========================
+   ABRIR FICHA
+========================= */
+
+function abrirFicha(codigo) {
+
+    const producto = todosLosProductos.find(p => String(p.CODIGO) === String(codigo));
+    if (!producto) return;
+
+    const contenedorFicha = document.getElementById("contenidoFicha");
+    const productoSinStock = !tieneStock(producto);
+
+    const esKiosco = esDeKiosco(producto);
+    const etiquetaSeccion = esKiosco 
+        ? `<span class="ficha-seccion-tag seccion-kiosco-tag">🍫 Kiosco</span>` 
+        : `<span class="ficha-seccion-tag seccion-tecno-tag">📱 Tecnología</span>`;
+
+    const precioTarjetaRaw = producto.PRECIO || producto["PRECIO TARJ"] || producto.PRECIO_TARJ || producto["PRECIO TARJETA"] || producto.PRECIO_TARJETA;
+    const precioTarjetaFormateado = precioTarjetaRaw
+        ? `$ ${Number(precioTarjetaRaw).toLocaleString("es-AR", { minimumFractionDigits: 0 })}`
+        : "Consulte";
+
+    const precioEfectivoRaw = producto["PRECIO EFECTIVO"] || producto.PRECIO_EFECTIVO;
+    const precioEfectivoFormateado = precioEfectivoRaw
+        ? `$ ${Number(precioEfectivoRaw).toLocaleString("es-AR", { minimumFractionDigits: 0 })}`
+        : "Consulte";
+
+    const costoFichaHtml = modoCosto0
+        ? `<div class="ficha-costo-box">💼 Costo del producto: ${obtenerCostoFormateado(producto)}</div>`
+        : "";
+
+    const mensajeFicha = encodeURIComponent(`Hola, consulto por ${producto.DESCRIPCION} (${producto.CODIGO})`);
+
+    const avisoSinStock = productoSinStock
+        ? `<div style="background:#fee2e2; color:#b91c1c; border:1px solid #fecaca; padding:10px; border-radius:10px; text-align:center; font-weight:bold; margin:10px 0;">🚫 FIGURA SIN STOCK EN WEB</div>`
+        : "";
+
+    contenedorFicha.innerHTML = `
+        <img
+            class="ficha-img"
+            src="fotos/${producto.CODIGO}.jpg"
+            alt="${producto.DESCRIPCION}"
+            onerror="this.onerror=null; this.src='https://placehold.co/400x300/e2e8f0/64748b?text=Sin+imagen+disponible';"
+            style="margin-top:10px; margin-bottom:5px;"
+        >
+        <div>
+            <div style="margin-top:5px; margin-bottom:5px;">
+                <span class="ficha-categoria">${producto.CATEGORIA || 'Gral'}</span>
+                ${etiquetaSeccion}
+            </div>
+            <h2 class="ficha-descripcion" style="margin:5px 0; font-size:18px; line-height:1.3;">${producto.DESCRIPCION}</h2>
+            <p class="ficha-codigo" style="margin:0 0 5px 0; font-size:13px;">
+                <strong>Código del producto:</strong> ${producto.CODIGO}
+            </p>
+            ${avisoSinStock}
+            <div class="ficha-precios-box" style="margin:5px 0; padding:10px;">
+                <p class="ficha-precio-ef" style="margin:0; font-size:24px;">
+                    💵 ${precioEfectivoFormateado}
+                    <span style="font-size:13px; color:#475569; font-weight:600;">en Efectivo / Transferencia</span>
+                </p>
+                <p class="ficha-precio-tarj" style="margin:2px 0 0 0; font-size:15px;">
+                    💳 Tarjeta, CrediAPP, Go Cuotas: ${precioTarjetaFormateado}
+                </p>
+                ${costoFichaHtml}
+            </div>
+            <button class="btn-carrito" onclick="agregarAlCarrito('${producto.CODIGO}')" style="padding:12px; font-size:15px; margin-top:6px;">
+                ${productoSinStock ? "➕ Sumar al carrito (sin stock en web)" : "🛒 Agregar al carrito"}
+            </button>
+            <a class="btn-whatsapp-ficha" href="https://wa.me/${numeroWhatsApp}?text=${mensajeFicha}" target="_blank" style="margin-top:10px; padding:12px;">
+                📲 Consultar por WhatsApp
+            </a>
+        </div>
+    `;
+
+    document.getElementById("modalFicha").style.display = "flex";
+}
+
+
+/* =========================
+   CERRAR FICHA
+========================= */
+
+function cerrarFicha() {
+    document.getElementById("modalFicha").style.display = "none";
+}
+
+
+/* =========================
+   AGREGAR AL CARRITO
+========================= */
+
+function agregarAlCarrito(codigo) {
+
+    const producto = todosLosProductos.find(p => String(p.CODIGO).trim().toLowerCase() === String(codigo).trim().toLowerCase());
+    if (!producto) return false;
+
+    carrito.push(producto);
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+    document.getElementById("cantidadCarrito").textContent = carrito.length;
+    return true;
+}
+
+
+/* =========================
+   CARGAR AL CARRITO POR CÓDIGO
+========================= */
+
+function agregarPorCodigoCarrito() {
+    const input = document.getElementById("inputCodigoCarrito");
+    const estado = document.getElementById("estadoCodigoCarrito");
+    const codigoBuscado = String(input.value || "").trim().toLowerCase();
+
+    if (!codigoBuscado) {
+        estado.style.color = "#b91c1c";
+        estado.textContent = "Ingresá un código de producto.";
+        return;
+    }
+
+    const producto = todosLosProductos.find(p => String(p.CODIGO || "").trim().toLowerCase() === codigoBuscado);
+
+    if (!producto) {
+        estado.style.color = "#b91c1c";
+        estado.textContent = `No se encontró ningún producto con código "${input.value.trim()}".`;
+        return;
+    }
+
+    agregarAlCarrito(producto.CODIGO);
+    input.value = "";
+    input.focus();
+
+    renderizarListaCarrito();
+
+    const estadoActualizado = document.getElementById("estadoCodigoCarrito");
+    const avisoStock = !tieneStock(producto) ? " (sin stock en web)" : "";
+    estadoActualizado.style.color = "#15803d";
+    estadoActualizado.textContent = `Sumado: ${producto.DESCRIPCION}${avisoStock}`;
+}
+
+
+/* =========================
+   ELIMINAR CARRITO / VACIAR DIRECTO
+========================= */
+
+function eliminarDelCarrito(indice) {
+    carrito.splice(indice, 1);
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+    document.getElementById("cantidadCarrito").textContent = carrito.length;
+
+    if (carrito.length === 0) {
+        cerrarCarrito();
+    } else {
+        renderizarListaCarrito();
+    }
+}
+
+function vaciarCarrito() {
+    carrito = [];
+    localStorage.setItem("carrito", JSON.stringify(carrito));
+    document.getElementById("cantidadCarrito").textContent = "0";
+    const estado = document.getElementById("estadoCodigoCarrito");
+    if (estado) estado.textContent = "";
+    cerrarCarrito();
+}
+
+
+/* =========================
+   RENDERIZAR LISTA CARRITO
+========================= */
+
+function renderizarListaCarrito() {
+
+    const lista = document.getElementById("listaCarrito");
+    lista.innerHTML = "";
+
+    if (carrito.length === 0) {
+        lista.innerHTML = `
+            <p style="text-align:center; color:#64748b; padding:16px 0; margin:0;">
+                El carrito está vacío. Podés sumar un producto escribiendo su código arriba.
+            </p>
+        `;
+        return;
+    }
+
+    let totalEfectivo = 0;
+    let totalTarjeta = 0;
+    const tieneAlgunSinStock = carrito.some(p => !tieneStock(p));
+
+    if (tieneAlgunSinStock) {
+        lista.innerHTML += `
+            <div class="aviso-carrito-sinstock">
+                ⚠️ Hay ítems marcados como "Sin stock en web" sumados en este total.
+            </div>
+        `;
+    }
+
+    carrito.forEach((producto, indice) => {
+
+        const sinStockItem = !tieneStock(producto);
+        const precioEf = Number(producto["PRECIO EFECTIVO"] || producto.PRECIO_EFECTIVO || 0);
+        const precioTarjRaw = producto.PRECIO || producto["PRECIO TARJ"] || producto.PRECIO_TARJ || producto["PRECIO TARJETA"] || producto.PRECIO_TARJETA || 0;
+        const precioTarj = Number(precioTarjRaw);
+
+        totalEfectivo += precioEf;
+        totalTarjeta += precioTarj;
+
+        const badgeSinStock = sinStockItem ? `<span class="tag-item-sinstock">SIN STOCK EN WEB</span>` : "";
+
+        lista.innerHTML += `
+            <p style="display:flex; justify-content:space-between; align-items:center; border-bottom:1px solid #eee; padding:8px 0; margin:5px 0;">
+                <span>
+                    <strong>${indice + 1}.</strong> ${producto.DESCRIPCION} ${badgeSinStock}
+                    <br>
+                    <small style="color:#64748b;">Cód: ${producto.CODIGO}</small> • 
+                    <small style="color:#16a34a; font-weight:bold;">Ef: $ ${precioEf.toLocaleString("es-AR")}</small> | 
+                    <small style="color:#64748b;">Tarj: $ ${precioTarj.toLocaleString("es-AR")}</small>
+                </span>
+                <button onclick="eliminarDelCarrito(${indice})" style="border:none; background:#ef4444; color:white; border-radius:6px; cursor:pointer; padding:4px 8px;">
+                    ❌
+                </button>
+            </p>
+        `;
+    });
+
+    lista.innerHTML += `
+        <hr style="border:0; border-top:1px solid #e2e8f0; margin:15px 0 10px 0;">
+        <div style="text-align:right;">
+            <h3 style="color:#16a34a; margin:4px 0; font-size:16px;">
+                Total Efectivo: $ ${totalEfectivo.toLocaleString("es-AR")}
+            </h3>
+            <h4 style="color:#64748b; margin:4px 0; font-size:14px; font-weight:600;">
+                Total Tarjeta / Cuotas: $ ${totalTarjeta.toLocaleString("es-AR")}
+            </h4>
+        </div>
+    `;
+}
+
+
+/* =========================
+   VER CARRITO
+========================= */
+
+function verCarrito() {
+
+    const modal = document.getElementById("modalCarrito");
+    const estado = document.getElementById("estadoCodigoCarrito");
+    if (estado) estado.textContent = "";
+
+    renderizarListaCarrito();
+    modal.style.display = "flex";
+}
+
+
+/* =========================
+   CERRAR CARRITO
+========================= */
+
+function cerrarCarrito() {
+    document.getElementById("modalCarrito").style.display = "none";
+}
+
+
+/* =========================
+   NORMALIZAR TELÉFONO WHATSAPP
+========================= */
+
+function normalizarNumeroWhatsapp(valorIngresado) {
+    const soloDigitos = String(valorIngresado || "").replace(/\D/g, "");
+    if (!soloDigitos) return numeroWhatsApp;
+
+    if (soloDigitos.startsWith("549")) return soloDigitos;
+    if (soloDigitos.startsWith("54") && soloDigitos.length >= 12) {
+        return "549" + soloDigitos.slice(2);
+    }
+    if (soloDigitos.length === 10) {
+        return "549" + soloDigitos;
+    }
+    return soloDigitos;
+}
+
+
+/* =========================
+   WHATSAPP CARRITO
+========================= */
+
+function enviarCarritoWhatsapp() {
+
+    if (carrito.length === 0) {
+        alert("El carrito está vacío. Agregá al menos un producto.");
+        return;
+    }
+
+    const inputNumero = document.getElementById("numeroClienteWhatsapp");
+    const destinoWhatsapp = normalizarNumeroWhatsapp(inputNumero ? inputNumero.value : "");
+
+    let mensaje = "Hola, te compartimos el detalle de tu pedido en Tecnocodys:\n\n";
+    let totalEfectivo = 0;
+    let totalTarjeta = 0;
+
+    carrito.forEach((producto, indice) => {
+        const sinStockItem = !tieneStock(producto);
+        const precioEf = Number(producto["PRECIO EFECTIVO"] || producto.PRECIO_EFECTIVO || 0);
+        const precioTarjRaw = producto.PRECIO || producto["PRECIO TARJ"] || producto.PRECIO_TARJ || producto["PRECIO TARJETA"] || producto.PRECIO_TARJETA || 0;
+        const precioTarj = Number(precioTarjRaw);
+
+        totalEfectivo += precioEf;
+        totalTarjeta += precioTarj;
+
+        const notaStock = sinStockItem ? " [Sin stock en web]" : "";
+        mensaje += `${indice + 1}. ${producto.DESCRIPCION} (${producto.CODIGO})${notaStock}\n   └ Ef: $ ${precioEf.toLocaleString("es-AR")} | Tarj: $ ${precioTarj.toLocaleString("es-AR")}\n`;
+    });
+
+    mensaje += `\nTotal productos: ${carrito.length}`;
+    mensaje += `\n💵 Total en efectivo: $ ${totalEfectivo.toLocaleString("es-AR")}`;
+    mensaje += `\n💳 Total en tarjeta/cuotas: $ ${totalTarjeta.toLocaleString("es-AR")}`;
+
+    window.open(`https://wa.me/${destinoWhatsapp}?text=${encodeURIComponent(mensaje)}`, "_blank");
+}
+
+
+/* =========================
+   CERRAR MODALES AL HACER CLICK AFUERA
+========================= */
+
+window.onclick = function(event) {
+    const modalFicha = document.getElementById("modalFicha");
+    const modalCarrito = document.getElementById("modalCarrito");
+
+    if (event.target === modalFicha) cerrarFicha();
+    if (event.target === modalCarrito) cerrarCarrito();
+};
+
+
+/* =========================
+   INICIAR
+========================= */
+
+cargarProductos();
+
+</script>
+
+</body>
+</html>
